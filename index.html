@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Phishing Detector</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>AI Phishing Detector</h1>
+        
+        <label for="emailInput">Paste Email:</label>
+        <textarea id="emailInput" placeholder="Paste the suspicious email content here..."></textarea>
+        
+        <button id="analyzeBtn">Analyze Email</button>
+
+        <!-- Results section (hidden by default) -->
+        <div id="results" class="hidden">
+            <hr>
+            <div class="result-item">
+                <strong>Risk Score:</strong> <span id="riskScore">0%</span>
+            </div>
+            <div class="result-item">
+                <strong>Risk Level:</strong> <span id="riskLevel" class="safe">LOW</span>
+            </div>
+
+            <h3>Detected Indicators:</h3>
+            <ul id="indicatorsList"></ul>
+
+            <h3>Recommendations:</h3>
+            <ul id="recommendationsList"></ul>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
